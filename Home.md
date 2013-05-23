@@ -1,1 +1,1 @@
-- Hard-/Software [Spezifikation](Spezifikation)
+- [Hard-/Software Spezifikation](wiki/Spezifikation)
