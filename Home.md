@@ -1,1 +1,1 @@
-Welcome to the rpi_radio wiki!
+- Hard-/Software [Spezifikation](Spezifikation)
