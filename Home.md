@@ -1,1 +1,2 @@
 - [Hard-/Software Spezifikation](wiki/Spezifikation)
+- [Wiring](wiki/Wiring)
