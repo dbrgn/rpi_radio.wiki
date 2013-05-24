@@ -2,6 +2,8 @@ Das RaspberryPi wird folgendermassen verkabelt:
 
 ![Diagramm](https://raw.github.com/dbrgn/rpi_radio/master/docs/wiring.png)
 
+(Sourcecode für Diagramm findet sich hier: https://github.com/dbrgn/rpi_radio/blob/master/docs/wiring.tex)
+
 **Pins**
 - 1: 3.3V
 - 2: 5V
