@@ -1,6 +1,6 @@
 ### Hardware
 
-- Display: HD44780 4x20 Char LCD (mit https://github.com/dbrgn/RPLCD)
+- Display: 4x20 Char LCD [EA DOGM204-A](http://www.lcd-module.de/fileadmin/pdf/doma/dogm204%20preliminary.pdf) (mit https://github.com/dbrgn/RPLCD)
 - Raspberry Pi A oder B Rev. 2
 - Drehencoder mit Button
 - Drei weitere Buttons (leuchtend?) für Back/Menu, Play/Pause und Power
