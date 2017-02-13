@@ -5,7 +5,7 @@
     `$ sudo modprobe fbtft dma`  
     `$ sudo modprobe fbtft_device name=rpi-display rotate=90 gpios=reset:5,backlight:12,dc:6`
 
-3. Xterminal installieren
+3. Xterminal installieren:  
     `$ sudo apt-get install xterm`
 
 4. XServer starten:  
